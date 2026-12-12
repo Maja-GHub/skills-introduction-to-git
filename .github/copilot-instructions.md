@@ -1,9 +1,17 @@
-# General Copilot instructions
+# Copilot instructions
 
-- Inspect relevant source, configuration, documentation, and tests before making changes. Derive the project stack and conventions from the repository rather than assuming them.
-- Make the smallest change that fully addresses the request, and preserve existing behavior and established patterns.
-- Use the repository's existing tools and commands. Run focused tests or checks for changed behavior, and clearly report checks that could not be run.
-- Keep changes type-safe and handle errors explicitly. Validate inputs and avoid silent fallbacks.
-- Do not add dependencies, change generated files, or modify unrelated code unless the task requires it.
-- Never expose credentials, tokens, or other secrets in code, logs, tests, or documentation.
-- If a missing requirement materially affects behavior or architecture, ask before choosing an approach.
+## Project context
+
+This is a GitHub Skills self-paced "Introduction to Git" exercise. The learner-facing exercise is a small browser game, Stack Overflown, implemented with plain HTML, CSS, and JavaScript under `src/` (`index.html`, `index.js`, `patterns.js`, and `style.css`). Exercise steps live under `.github/steps/`; GitHub Actions workflows use `skills/exercise-toolkit`. The devcontainer configures the learner environment and Live Server preview.
+
+## Architecture and validation
+
+There is no package manager, build script, or automated test suite. Preview the game in the configured Codespaces/VS Code Live Server environment and manually verify browser behavior. Exercise progression and setup are workflow-driven; preserve the expected `.github/steps/` paths and toolkit integration.
+
+## Working guidance
+
+- Keep game code dependency-free unless the task explicitly requires otherwise.
+- Avoid changing exercise workflow behavior, step filenames, or devcontainer assumptions as incidental cleanup.
+- Make learner-facing changes clear and consistent with the self-paced Git exercise.
+- Report that verification is manual; no automated tests are configured.
+- Never expose credentials or other secrets.
